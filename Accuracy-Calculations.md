@@ -1,5 +1,3 @@
-# Accuracy Calculations
-
 **n = the total of notes in a chart**
 
 ![Vanilla Accuracy](https://github.com/Starexify/Starexify/blob/main/resources/BadHUD/Vanila.png?raw=true)
